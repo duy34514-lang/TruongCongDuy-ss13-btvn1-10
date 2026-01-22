@@ -1,0 +1,41 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.note {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+}
+form {
+    width: 100%;
+}
+form p {
+    text-align: center;
+}
+form h2 {
+    text-align: center;
+}
+.mot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.mot a {
+    text-decoration: none;
+}
+form button{
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.hoi a {
+    text-decoration: none;
+}

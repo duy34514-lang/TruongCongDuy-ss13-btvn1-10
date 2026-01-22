@@ -1,0 +1,57 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.note {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+}
+form {
+    width: 100%;
+}
+form p {
+    text-align: center;
+}
+.dang_ky {
+    font-weight: bold;
+    font-size: 25px;
+}
+.haha {
+    display: flex;
+    justify-content: center;
+    gap: 5%;
+    align-items: center;
+    width: 100%;
+}
+.haha div {
+    width: 50%;
+}
+.btn {
+    width: 100%;
+}
+.hoi {
+    text-align: center;
+    padding-top: 10px;
+    margin: 20px 0px;
+}
+@media (max-width:768px) {
+    .haha {
+        display: flex;
+        flex-direction: column;
+
+    }
+    .haha div {
+        width: 100%;
+    }
+    .hoi {
+        border-top: 1px solid black;
+    }
+}
